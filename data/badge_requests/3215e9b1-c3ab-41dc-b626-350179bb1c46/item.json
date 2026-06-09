@@ -1,0 +1,21 @@
+{
+  "id": "3215e9b1-c3ab-41dc-b626-350179bb1c46",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-04-22T16:07:31.269451Z",
+  "updated_at": "2025-04-25T16:35:53.705429Z",
+  "doc_id": null,
+  "user_id": "93481c42-94fa-46f9-9d78-c00169593046",
+  "badge_id": "c3786185-36f2-4b06-b818-778507bd9cd5",
+  "form_entry_id": "f908daf3-7d11-4327-98f6-23745869c921",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/f94f09c-Badge%20%2820%29.png": "assets/1-Badge__20_.png",
+    "public/b4c857d-RESOURCE POSTER.png": "assets/2-RESOURCE_POSTER.png",
+    "public/f94f09c-Badge (20).png": "assets/1-Badge__20_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/f94f09c-Badge%20%2820%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/anais-valdez\" class=\"underline text-blue-600\">Anais Valdez</a></div><div><b>Badge:</b> <a href=\"/badge/c3786185-36f2-4b06-b818-778507bd9cd5\" class=\"underline text-blue-600\">Resource Poster</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Upload your resource poster here:</div><div class=\"w-64 h-64\"><img class=\"w-full h-full object-cover\" src=\"https://s3.amazonaws.com/participate-community/public/b4c857d-RESOURCE%20POSTER.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAVPMUYZRFOOZHXWMJ%2F20260528%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20260528T134439Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=282966c0067dd3906133a9c9e67f53d2e1a19c86d8cdc014729cad3dd86abc66\"/></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

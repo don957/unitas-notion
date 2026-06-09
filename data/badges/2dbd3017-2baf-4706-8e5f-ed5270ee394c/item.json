@@ -1,0 +1,25 @@
+{
+  "id": "2dbd3017-2baf-4706-8e5f-ed5270ee394c",
+  "name": "LIGHTS Facilitator v1",
+  "public": true,
+  "type": "badge",
+  "type_value": "certificate",
+  "description": "The Certified LIGHTS Facilitator certification is designed to equip individuals with the knowledge and skills to effectively address issues related to human trafficking, exploitation, and abuse/neglect. As a Certified LIGHTS Facilitator, you will play a crucial role in raising awareness, providing support, and empowering youth to take action against these forms of harm.",
+  "tags": [],
+  "image": "public/f5e3eef-Badge (13).png",
+  "inserted_at": "2024-07-08T16:27:42.823568Z",
+  "updated_at": "2024-07-10T16:40:00.508266Z",
+  "user_id": null,
+  "criteria": "To become a Certified LIGHTS Facilitator for the first three prerequisite sessions, you must successfully complete the 12-hour Facilitator Training program, which will provide you with a comprehensive understanding of the issues surrounding human trafficking, exploitation, and abuse/neglect. The training will enhance your ability to engage with youth and deliver impactful sessions. In addition to the Facilitator Training, there are two additional requirements to complete; Create a resource poster.",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/f5e3eef-Badge%20%2813%29.png": "assets/1-Badge__13_.png",
+    "https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png": "assets/2-Add_a_heading__17_.png",
+    "public/d0e05c7-Add a heading (17).png": "assets/2-Add_a_heading__17_.png",
+    "public/f5e3eef-Badge (13).png": "assets/1-Badge__13_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/f5e3eef-Badge%20%2813%29.png\" alt=\"The image representing the LIGHTS Facilitator v1 badge\"/></div></div><div title=\"Submit documentation to earn this badge\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\">\n  Get Started\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">LIGHTS Facilitator v1</h1><h2 class=\"text-xl \">Certificate</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png\" alt=\"The image representing the UNITAS issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/communities/e17d194b-cbff-427d-9b89-b3ae561b8284\" class=\"text-blue-600 underline\">\n              UNITAS\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>The Certified LIGHTS Facilitator certification is designed to equip individuals with the knowledge and skills to effectively address issues related to human trafficking, exploitation, and abuse/neglect. As a Certified LIGHTS Facilitator, you will play a crucial role in raising awareness, providing support, and empowering youth to take action against these forms of harm.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nTo become a Certified LIGHTS Facilitator for the first three prerequisite sessions, you must successfully complete the 12-hour Facilitator Training program, which will provide you with a comprehensive understanding of the issues surrounding human trafficking, exploitation, and abuse/neglect. The training will enhance your ability to engage with youth and deliver impactful sessions. In addition to the Facilitator Training, there are two additional requirements to complete; Create a resource poster.</p></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

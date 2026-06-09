@@ -1,0 +1,21 @@
+{
+  "id": "b9195857-3870-4da6-a9d8-7f7d9c678546",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2024-07-15T15:23:42.595772Z",
+  "updated_at": "2024-07-22T15:37:43.811737Z",
+  "doc_id": null,
+  "user_id": "dcb51b10-397e-4f9b-bc99-4c865c412720",
+  "badge_id": "c3786185-36f2-4b06-b818-778507bd9cd5",
+  "form_entry_id": "0edb4dc2-9dc8-45a3-851b-d7a93996ada7",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/f94f09c-Badge%20%2820%29.png": "assets/1-Badge__20_.png",
+    "public/acc75bb-Lights Resource Poster.pdf": "assets/2-Lights_Resource_Poster.pdf",
+    "public/f94f09c-Badge (20).png": "assets/1-Badge__20_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/f94f09c-Badge%20%2820%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/kriaten-harty\" class=\"underline text-blue-600\">Kriaten Harty</a></div><div><b>Badge:</b> <a href=\"/badge/c3786185-36f2-4b06-b818-778507bd9cd5\" class=\"underline text-blue-600\">Resource Poster</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Upload your resource poster here:</div><a href=\"https://s3.amazonaws.com/participate-community/public/acc75bb-Lights%20Resource%20Poster.pdf?response-content-disposition=attachment%3B%20filename%3D%22Lights%20Resource%20Poster.pdf%22&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAVPMUYZRFOOZHXWMJ%2F20260528%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20260528T134446Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=109427288a8d4da5420cc13b97dc83e211510421db779dc921bcba1a1bca7282\" class=\"text-blue-600 underline flex items-center gap-2\">\n    View File\n    <svg xmlns=\"http://www.w3.org/2000/svg\" class=\"w-5 h-5\" viewbox=\"0 0 24 24\" stroke=\"currentColor\" aria-hidden=\"true\" fill=\"none\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"></path></svg></a></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

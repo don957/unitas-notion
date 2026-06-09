@@ -1,0 +1,21 @@
+{
+  "id": "cb8f470c-6808-4351-b1fa-fd6a31b3a423",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-05-07T21:29:23.081467Z",
+  "updated_at": "2025-05-16T13:55:46.044577Z",
+  "doc_id": null,
+  "user_id": "499febaf-b937-4cf2-9d05-be45c97fdf18",
+  "badge_id": "c3786185-36f2-4b06-b818-778507bd9cd5",
+  "form_entry_id": "2162e6f4-281f-4a36-95b7-976625a0c599",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/f94f09c-Badge%20%2820%29.png": "assets/1-Badge__20_.png",
+    "public/7ccacf2-image.jpg": "assets/2-image.jpg",
+    "public/f94f09c-Badge (20).png": "assets/1-Badge__20_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/f94f09c-Badge%20%2820%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/leila-sand\" class=\"underline text-blue-600\">Leila Sand</a></div><div><b>Badge:</b> <a href=\"/badge/c3786185-36f2-4b06-b818-778507bd9cd5\" class=\"underline text-blue-600\">Resource Poster</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Upload your resource poster here:</div><div class=\"w-64 h-64\"><img class=\"w-full h-full object-cover\" src=\"https://s3.amazonaws.com/participate-community/public/7ccacf2-image.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAVPMUYZRFOOZHXWMJ%2F20260528%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20260528T134448Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=0303e0f4dc5fce5356e5e80ec44e16a22be22f528440860bd2f3a93c5459c784\"/></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

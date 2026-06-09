@@ -1,0 +1,20 @@
+{
+  "id": "1cbeb9a2-fc8c-4769-8e13-726bdfbfe196",
+  "status": "submitted",
+  "type": "badge_request",
+  "inserted_at": "2026-01-27T13:52:48.314095Z",
+  "updated_at": "2026-01-27T13:53:10.136664Z",
+  "doc_id": null,
+  "user_id": "376a2443-a545-4499-b3e1-1c4fafcbd7e8",
+  "badge_id": "95ae9ee4-b09f-4649-a6bf-1d5df2ccc8b1",
+  "form_entry_id": "91cf4840-4f7f-4a9d-959c-d7dc26b618bb",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/6b1d7b4-Badge%20%2819%29.png": "assets/1-Badge__19_.png",
+    "public/6b1d7b4-Badge (19).png": "assets/1-Badge__19_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/6b1d7b4-Badge%20%2819%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/joanne-iapoce-keenan\" class=\"underline text-blue-600\">Joanne Iapoce-Keenan</a></div><div><b>Badge:</b> <a href=\"/badge/95ae9ee4-b09f-4649-a6bf-1d5df2ccc8b1\" class=\"underline text-blue-600\">Disclaimer</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">By checking the box, I acknowledge that I have read, understood, and agree to comply with the terms of use for the LIGHTS course materials. These materials are copyrighted and for course-related purposes only. Unauthorized retention, duplication, distribution, or modification is prohibited.:</div><div class=\"flex flex-col gap-5\"><div class=\"flex gap-2 items-center\"><input type=\"checkbox\" disabled=\"disabled\" checked=\"checked\" class=\"appearance-none border-slate-300 checked:bg-slate-300 checked:hover:bg-slate-300\"/>\n      I agree to these terms and conditions\n    </div></div></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

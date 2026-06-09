@@ -1,0 +1,25 @@
+{
+  "id": "1d62fb97-bfa8-4e94-b5de-fce97e68506e",
+  "name": "Pioneer",
+  "public": true,
+  "type": "badge",
+  "type_value": "badge",
+  "description": "In recognition of their outstanding contributions and dedication as a founding member of our community, this Community Pioneer badge recognizes how you played a vital role in the launch and establishment of our vibrant and thriving community.\n\nYou've introduced yourself to the community in the discussion, fostering a sense of connection and welcoming atmosphere for new members. Your sharing served as an excellent example of the community's spirit and values.",
+  "tags": [],
+  "image": "public/22bd552-Badge Images (21).png",
+  "inserted_at": "2023-05-31T18:13:20.764220Z",
+  "updated_at": "2024-07-10T19:30:38.723952Z",
+  "user_id": null,
+  "criteria": "Join the UNITAS Community and introduce yourself in the welcome announcement discussion.",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/22bd552-Badge%20Images%20%2821%29.png": "assets/1-Badge_Images__21_.png",
+    "https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png": "assets/2-Add_a_heading__17_.png",
+    "public/22bd552-Badge Images (21).png": "assets/1-Badge_Images__21_.png",
+    "public/d0e05c7-Add a heading (17).png": "assets/2-Add_a_heading__17_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/22bd552-Badge%20Images%20%2821%29.png\" alt=\"The image representing the Pioneer badge\"/></div></div><div title=\"This badge is automatically awarded.\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\" disabled=\"disabled\">\n  Auto-awarded\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">Pioneer</h1><h2 class=\"text-xl \">Badge</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png\" alt=\"The image representing the UNITAS issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/communities/e17d194b-cbff-427d-9b89-b3ae561b8284\" class=\"text-blue-600 underline\">\n              UNITAS\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>In recognition of their outstanding contributions and dedication as a founding member of our community, this Community Pioneer badge recognizes how you played a vital role in the launch and establishment of our vibrant and thriving community.\n\nYou&#39;ve introduced yourself to the community in the discussion, fostering a sense of connection and welcoming atmosphere for new members. Your sharing served as an excellent example of the community&#39;s spirit and values.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nJoin the UNITAS Community and introduce yourself in the welcome announcement discussion.</p></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

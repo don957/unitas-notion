@@ -1,0 +1,25 @@
+{
+  "id": "187303c0-5af3-4e35-a204-9db1db34eac5",
+  "name": "Session 3",
+  "public": true,
+  "type": "badge",
+  "type_value": "micro_credential",
+  "description": "This micro credential recognizes your understanding of sextortion, the tactics used by online predators, and the importance of recognizing and seeking help for unhealthy online interactions. By earning this micro credential, you demonstrate a commitment to raising awareness and preventing sextortion, as well as supporting at-risk individuals.",
+  "tags": [],
+  "image": "public/743a0c7-Badge (17).png",
+  "inserted_at": "2024-07-10T19:31:40.999258Z",
+  "updated_at": "2025-04-25T17:00:36.821329Z",
+  "user_id": null,
+  "criteria": "* Understand the tactics used by online predators to target, trick, and trap victims.\n\n* Thoughtfully respond to reflection questions in the discussion in [Session 3](https://participate.community/docs/86fa0695-2482-46e5-b63f-20da0f906393).",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/743a0c7-Badge%20%2817%29.png": "assets/1-Badge__17_.png",
+    "https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png": "assets/2-Add_a_heading__17_.png",
+    "public/743a0c7-Badge (17).png": "assets/1-Badge__17_.png",
+    "public/d0e05c7-Add a heading (17).png": "assets/2-Add_a_heading__17_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col items-stretch gap-8 md:flex-row\"><div class=\"space-y-4\"><div class=\"px-8 py-10 bg-white rounded-lg shadow flex justify-center items-center\"><div class=\"w-32 h-32 rounded-full overflow-hidden shadow-2xl\"><img class=\"w-full h-full object-cover\" src=\"/img/k/public/743a0c7-Badge%20%2817%29.png\" alt=\"The image representing the Session 3 badge\"/></div></div><div title=\"This badge is automatically awarded.\"><button type=\"button\" class=\"px-4 py-2 text-sm rounded-md inline-flex items-center border border-transparent font-medium shadow-sm text-white bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 w-full justify-center disabled:opacity-50\" disabled=\"disabled\">\n  Auto-awarded\n</button></div></div><div class=\"flex flex-col gap-8 w-full px-8 py-10 bg-white rounded-lg shadow \"><div class=\"flex flex-col gap-4 md:gap-0 md:flex-row md:justify-between\"><div class=\"text-center md:text-left space-y-4 md:space-y-2\"><h1 class=\"text-4xl font-bold\">Session 3</h1><h2 class=\"text-xl \">Micro-Credential</h2></div><div class=\"flex gap-4\"><div class=\"w-12 h-12 overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"https://participate.community/img/k/public/d0e05c7-Add%20a%20heading%20%2817%29.png\" alt=\"The image representing the UNITAS issuer\"/></div><div><div>Issuer</div><div><a href=\"https://participate.community/communities/e17d194b-cbff-427d-9b89-b3ae561b8284\" class=\"text-blue-600 underline\">\n              UNITAS\n            </a></div></div></div></div><div class=\"border-b border-slate-200\"></div><div class=\"flex flex-col gap-y-6\"><div><h3 class=\"text-2xl font-bold\">Description</h3><div>This micro credential recognizes your understanding of sextortion, the tactics used by online predators, and the importance of recognizing and seeking help for unhealthy online interactions. By earning this micro credential, you demonstrate a commitment to raising awareness and preventing sextortion, as well as supporting at-risk individuals.</div></div><div><h3 class=\"text-2xl font-bold\">Criteria</h3><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><ul><li><p>\nUnderstand the tactics used by online predators to target, trick, and trap victims.    </p></li><li><p>\nThoughtfully respond to reflection questions in the discussion in <a href=\"https://participate.community/docs/86fa0695-2482-46e5-b63f-20da0f906393\">Session 3</a>.    </p></li></ul></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

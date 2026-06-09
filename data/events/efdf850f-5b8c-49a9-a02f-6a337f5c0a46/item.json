@@ -1,0 +1,23 @@
+{
+  "id": "efdf850f-5b8c-49a9-a02f-6a337f5c0a46",
+  "name": "First Friday",
+  "type": "event",
+  "type_value": "meet_up",
+  "description": "Come together and share",
+  "image": "",
+  "start_time": "20:00:00",
+  "kind": "in_person",
+  "duration": 180,
+  "url": "",
+  "inserted_at": "2023-06-13T18:34:02.355350Z",
+  "updated_at": "2023-06-13T18:34:02.355350Z",
+  "timezone": "America/Chicago",
+  "start_date": "2023-06-23",
+  "user_id": null,
+  "asset_errors": [],
+  "asset_map": {},
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"space-y-4\"><div class=\"bg-white rounded-md\"><div class=\"p-4\"><div class=\"flex-none w-full h-96 mr-8 rounded-md overflow-hidden\"><img class=\"w-full h-full object-cover\" src=\"/images/events/1.png\" alt=\"Event Banner Image\"/></div></div><div class=\"p-4\"><div class=\"flex justify-between\"><h1 class=\"font-bold text-4xl\">\n          First Friday\n        </h1><div class=\"flex flex-col border border-slate-200 w-16 h-16 rounded-md\"><div class=\"flex-none text-center text-sm\">\n    JUN\n  </div><div class=\"flex-1 bg-slate-200 flex justify-center items-center text-xl font-bold rounded-b-md\">\n    23\n  </div></div></div><div class=\"flex justify-start gap-64 items-center\"><div class=\"flex items-center gap-2\"><div class=\"flex flex-col border border-slate-200 w-12 h-12 rounded-md\"><div class=\"flex-none text-center text-sm\">\n    JUN\n  </div><div class=\"flex-1 bg-slate-200 flex justify-center items-center text-xl font-bold rounded-b-md\">\n    23\n  </div></div><div><div class=\"font-semibold text-lg text-slate-700\"><time id=\"e-date\" datetime=\"2023-06-23T20:00:00-05:00\" data-format=\"date-long\">\n  \n      June 23, 2023\n    \n</time></div><div class=\"font-normal text-sm text-slate-500\"><time id=\"e-start\" datetime=\"2023-06-23T20:00:00-05:00\" data-format=\"time-short\">\n  \n      8:00 pm\n    \n</time> -\n              <time id=\"e-end\" datetime=\"2023-06-23T23:00:00-05:00\" data-format=\"time-short\">\n  \n      11:00 pm\n    \n</time></div></div></div><div class=\"flex justify-center items-center gap-2\"><div class=\"text-center border border-slate-200 p-2 rounded-md\"><svg xmlns=\"http://www.w3.org/2000/svg\" class=\"w-6 h-6 fill-slate-400\" viewbox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path fill-rule=\"evenodd\" d=\"M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z\" clip-rule=\"evenodd\"></path></svg></div>\n  In person\n</div></div></div><div class=\"grid grid-cols-2 gap-4\"><div class=\"bg-white rounded-md\"><div class=\"p-4 font-bold text-lg\">Registration</div><hr/><div class=\"p-4\"><div class=\"flex gap-2\"><svg xmlns=\"http://www.w3.org/2000/svg\" class=\"w-6 h-6\" viewbox=\"0 0 24 24\" stroke=\"currentColor\" aria-hidden=\"true\" fill=\"none\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z\"></path></svg><span class=\"text-xl\">No upcoming sessions.</span></div></div></div><div class=\"bg-white rounded-md\"><div class=\"p-4 font-bold text-lg\">About Event</div><hr/><div class=\"p-4\"><div class=\"prose prose-a:text-blue-600 marker:prose-li:text-black first:prose-p:mt-0 prose-p:my-4 last:prose-p:mb-0 text-black leading-normal\"><p>\nCome together and share</p></div></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

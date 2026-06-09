@@ -1,0 +1,21 @@
+{
+  "id": "1637ed3f-6ebb-4ff1-a14d-0727c7dd059c",
+  "status": "awarded",
+  "type": "badge_request",
+  "inserted_at": "2025-09-04T17:36:08.469453Z",
+  "updated_at": "2025-09-08T01:02:49.760908Z",
+  "doc_id": null,
+  "user_id": "597a3616-5430-400f-9f07-cf0986da0edb",
+  "badge_id": "c3786185-36f2-4b06-b818-778507bd9cd5",
+  "form_entry_id": "ddd17c0c-4b0b-4ac7-8acc-cc50c1ea887c",
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/f94f09c-Badge%20%2820%29.png": "assets/1-Badge__20_.png",
+    "public/b085159-SBCHS.Lights Resource Poster25.pdf": "assets/2-SBCHS.Lights_Resource_Poster25.pdf",
+    "public/f94f09c-Badge (20).png": "assets/1-Badge__20_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/f94f09c-Badge%20%2820%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/marie-c-timothee\" class=\"underline text-blue-600\">Marie C Timothee</a></div><div><b>Badge:</b> <a href=\"/badge/c3786185-36f2-4b06-b818-778507bd9cd5\" class=\"underline text-blue-600\">Resource Poster</a></div></div></div><div></div></div></div><section title=\"Request responses\" class=\"w-full space-y-5 bg-white p-4\"><div class=\"flex flex-col gap-2\"><div class=\"font-bold\">Upload your resource poster here:</div><a href=\"https://s3.amazonaws.com/participate-community/public/b085159-SBCHS.Lights%20Resource%20Poster25.pdf?response-content-disposition=attachment%3B%20filename%3D%22SBCHS.Lights%20Resource%20Poster25.pdf%22&amp;X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAVPMUYZRFOOZHXWMJ%2F20260528%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20260528T134437Z&amp;X-Amz-Expires=3600&amp;X-Amz-SignedHeaders=host&amp;X-Amz-Signature=4097f67b916f5b15fd3d7bbdebff1ca3b926abd844a7721b92a4ddfee5086825\" class=\"text-blue-600 underline flex items-center gap-2\">\n    View File\n    <svg xmlns=\"http://www.w3.org/2000/svg\" class=\"w-5 h-5\" viewbox=\"0 0 24 24\" stroke=\"currentColor\" aria-hidden=\"true\" fill=\"none\" stroke-width=\"1.5\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"></path></svg></a></div></section></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}

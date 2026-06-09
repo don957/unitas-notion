@@ -1,0 +1,20 @@
+{
+  "id": "a95e36e6-9b29-46d4-96e7-344d44e1f032",
+  "status": "submitted",
+  "type": "badge_request",
+  "inserted_at": "2023-07-17T17:21:11.960308Z",
+  "updated_at": "2023-07-17T17:22:18.777288Z",
+  "doc_id": "f2554eef-f6d8-4039-b4a7-8613b1342888",
+  "user_id": "e9626cfb-8627-4c71-bbfd-96579a0b0f50",
+  "badge_id": "0876008f-dea4-459a-b400-97f077280a7f",
+  "form_entry_id": null,
+  "asset_errors": [],
+  "asset_map": {
+    "/img/k/public/8688b82-Badge%20Images%20%2822%29.png": "assets/1-Badge_Images__22_.png",
+    "public/8688b82-Badge Images (22).png": "assets/1-Badge_Images__22_.png"
+  },
+  "original_html": "<h1 id=\"primary-heading\" class=\"sr-only\">Home</h1><div class=\"flex flex-col gap-8\"><div class=\"bg-white p-4 shadow rounded-lg sticky top-8\"><div class=\"flex justify-between items-center\"><div class=\"flex flex-col sm:flex-row sm:items-center gap-4\"><div class=\"w-12 h-12\"><img class=\"object-cover rounded-md w-full h-full\" src=\"/img/k/public/8688b82-Badge%20Images%20%2822%29.png\" alt=\"Badge or credential logo image\"/></div><div class=\"flex flex-col\"><div><b>Name:</b> <a href=\"/u/lamont-hiebert\" class=\"underline text-blue-600\">Lamont Hiebert</a></div><div><b>Badge:</b> <a href=\"/badge/0876008f-dea4-459a-b400-97f077280a7f\" class=\"underline text-blue-600\">LIGHTS Facilitator</a></div></div></div><div></div></div></div><div class=\"space-y-8\"><div class=\"flex space-x-4\"><div class=\"grow\"><div class=\"max-w-[680px] m-auto px-1 flex flex-col gap-y-6\"><p>Complete these two requisites to earn the LIGHT Facilitator Certificate</p><p>Resource Poster Creation: You will be responsible for creating a resource poster that provides local and national information for youth to access support services or report instances of human trafficking, exploitation, or abuse/neglect. This task allows you to showcase your creativity and design skills while ensuring that the poster is informative and visually appealing. You have the freedom to customize the poster within the given template, making it engaging and easy for youth to understand and utilize.</p><p></p><p>Bias Assessment: As a Certified LIGHTS Facilitator, it is vital to maintain a non-biased approach and ensure equitable treatment for all individuals. Completing the Bias Assessment demonstrates your commitment to self-reflection and understanding any personal biases that may influence your facilitation. This assessment will provide insights into your own perspectives and help you develop strategies to create an inclusive and safe environment for all participants.</p></div></div></div></div></div>",
+  "ownership_reason": "owned",
+  "source_place_type": "community",
+  "source_place_id": "e17d194b-cbff-427d-9b89-b3ae561b8284"
+}
